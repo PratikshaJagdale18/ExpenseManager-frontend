@@ -1,0 +1,91 @@
+/* Full screen layout */
+.login-container {
+  display: flex;
+  height: 100vh;
+  font-family: "Poppins", sans-serif;
+} 
+
+.left-panel {
+  flex: 1;
+  position: relative;
+}
+.left-panel::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+/* RIGHT SIDE */
+.right-panel {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: transparent; /* ✅ FIX */
+}
+
+/* GLASS CARD */
+.glass-card {
+  width: 350px;
+  padding: 40px;
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.08); /* softer glass */
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3); /* 🔥 depth */
+
+  color: #fff;
+  text-align: center;
+}
+
+/* HEADINGS */
+.glass-card h1 {
+  margin-bottom: 10px;
+}
+
+.glass-card p {
+  margin-bottom: 20px;
+  color: #ccc;
+}
+
+/* INPUTS */
+.glass-card input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+
+  border-radius: 10px;
+  border: #000;
+
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  outline: none;
+}
+
+/* BUTTON */
+.glass-card button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+
+  background:#00ffcc;
+  color: rgb(11, 11, 11);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* REGISTER TEXT */
+.register-text {
+  margin-top: 15px;
+  color: black;
+}
+
+.register-text a {
+  color: #00ffcc;
+  text-decoration: none;
+}
