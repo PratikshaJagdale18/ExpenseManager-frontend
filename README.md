@@ -1,70 +1,130 @@
-# Getting Started with Create React App
+# 💰 Smart Expense Advisor
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A full-stack Expense Management System built using **Spring Boot, React, and MySQL** that helps users track, manage, and analyze their daily expenses with secure authentication and interactive dashboards.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Features
 
-### `npm start`
+* 🔐 JWT-based Authentication (Login & Register)
+* 💸 Add, Update, Delete Expenses (CRUD)
+* 📊 Dashboard with Charts (Category-wise & Monthly analysis)
+* ⚡ Real-time data updates
+* 🎨 Modern UI with glassmorphism design
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🛠️ Tech Stack
 
-### `npm test`
+### Frontend
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+* React.js
+* Axios
+* Chart.js
+* CSS
 
-### `npm run build`
+### Backend
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+* Spring Boot
+* Spring Security (JWT)
+* Hibernate (JPA)
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Database
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+* MySQL (Local)
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## ⚙️ Installation & Setup
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### 🔹 Clone Repository
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```bash id="l7f3xk"
+git clone https://github.com/your-username/expense-project.git
+cd expense-project
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+---
 
-## Learn More
+## 🔹 Backend Setup (Spring Boot)
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```bash id="cb0sdg"
+cd backend
+mvn clean install
+java -jar target/*.jar
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Backend runs on:
 
-### Code Splitting
+```text id="q5l7yo"
+http://localhost:8080
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+---
 
-### Analyzing the Bundle Size
+## 🔹 Frontend Setup (React)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```bash id="8psn7g"
+cd frontend
+npm install
+npm start
+```
 
-### Making a Progressive Web App
+Frontend runs on:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+```text id="o8l4tc"
+http://localhost:3000
+```
 
-### Advanced Configuration
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## 🔐 Environment Configuration
 
-### Deployment
+### Backend (application.properties)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+```properties id="0n1jfc"
+spring.datasource.url=jdbc:mysql://localhost:3306/expense_db
+spring.datasource.username=root
+spring.datasource.password=your_password
+spring.jpa.hibernate.ddl-auto=update
+```
 
-### `npm run build` fails to minify
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+### Frontend (API Setup)
+
+```javascript id="z9c7hf"
+baseURL: "http://localhost:8080/api"
+```
+
+---
+
+## 📊 Screenshots
+
+<img width="1919" height="932" alt="image" src="https://github.com/user-attachments/assets/f8678af3-5464-4216-877a-8ba1d203f8f5" />
+<img width="1916" height="905" alt="image" src="https://github.com/user-attachments/assets/42ff4538-26c6-4267-8ba3-6203cc138821" />
+<img width="1919" height="874" alt="image" src="https://github.com/user-attachments/assets/458241c9-e2b7-4fb4-bcdf-0281034bd197" />
+<img width="1908" height="648" alt="image" src="https://github.com/user-attachments/assets/98e4ea4b-8bab-4ea8-b23c-7a5f4ccfbd88" />
+
+
+
+---
+
+## 🧠 Key Learnings
+
+* Built REST APIs using Spring Boot
+* Implemented JWT authentication for secure access
+* Integrated frontend and backend using Axios
+* Designed responsive UI and data visualization
+
+---
+
+## 📌 Future Enhancements
+
+* 🌐 Deployment (Vercel + Railway)
+* 📈 Advanced analytics & AI suggestions
+* 📱 Mobile responsiveness improvements
+
+---
+
+
